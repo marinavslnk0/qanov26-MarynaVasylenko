@@ -14,5 +14,3 @@
 
 8\. User is Logged out and redirected to the Homepage as guest
 
-
-
